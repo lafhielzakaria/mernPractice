@@ -8,7 +8,7 @@ const MONGO_URI = "mongodb://localhost:27017/mern_practice";
 app.use(cors({
   origin: 'http://localhost:5173'
 }));
-
+app.use(express.json());
 mongoose.connect(MONGO_URI)
   .then(() => {
     console.log('MongoDB connected');
