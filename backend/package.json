@@ -1,0 +1,8 @@
+{
+  "name": "mern-practice-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "mongoose": "^9.1.5" }
+}
